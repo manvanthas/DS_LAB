@@ -9,6 +9,7 @@ typedef struct {
 } Customer;
 
 void printCustomerWithLowBalance(Customer customers[], int count) {
+    printf("Customers with balance <= $200:\n");
     for (int i = 0; i < count; i++) {
         if (customers[i].balance <= 200) {
             printf("%s\n", customers[i].name); // Added newline for proper output separation
@@ -17,6 +18,7 @@ void printCustomerWithLowBalance(Customer customers[], int count) {
 }
 
 void UpdateCustomersWithHighBalance(Customer customers[], int count) {
+    printf("Customers with balance >= 1000 after adding $100:\n");
     for (int i = 0; i < count; i++) {
         if (customers[i].balance >= 1000) {
             customers[i].balance += 100;
@@ -28,7 +30,7 @@ void UpdateCustomersWithHighBalance(Customer customers[], int count) {
 int main() {
     int i, numCustomers;  
     Customer customers[MAX];
-    
+    printf("Enter the number of customers:\n");
     scanf("%d", &numCustomers);
     
     // Input customer information
