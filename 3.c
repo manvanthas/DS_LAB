@@ -57,7 +57,7 @@ void checkpalindrome(char *str){
     for(int i=0;i<len;i++){
         push(&s,str[i]);
     }
-    for(int i=0;i<=len;i++){
+    for(int i=0;i<=len/2;i++){
        if(pop(&s)!=str[i]){
         printf("not a palindrome");
         return;
