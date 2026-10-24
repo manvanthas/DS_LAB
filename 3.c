@@ -30,7 +30,7 @@ void push(Stack *stack,int value){
 int pop(Stack *stack){
     if(isEmpty(stack)){
         printf("stack is empty\n");
-        return;
+        return -1;
     }
     int value=stack ->data[stack->top];
     stack ->top--;
@@ -39,13 +39,13 @@ int pop(Stack *stack){
 }
 
 void displaystack(Stack *stack){
-    if(isEmpty){
+    if(isEmpty(stack)){
         printf("stack is empty\n");
         return;
 
     }
     printf("stack elements are >> ");
-    for(int i=0;i<stack ->top;i++){
+    for(int i=0;i<=stack ->top;i++){
         printf("%d",stack ->data[i]);
     }
 }
@@ -54,10 +54,10 @@ void checkpalindrome(char *str){
     Stack s;
     initialize(&s);
     int len= strlen(str);
-    for(int i=0;i<=len;i++){
-        push(&str,str[i]);
+    for(int i=0;i<len;i++){
+        push(&s,str[i]);
     }
-    for(int i=0;i<=len/2;i++){
+    for(int i=0;i<=len;i++){
        if(pop(&s)!=str[i]){
         printf("not a palindrome");
         return;
@@ -101,7 +101,7 @@ int main(){
                  checkpalindrome(str);
                  break;
             case 4:
-                 displaystack(&str);
+                 displaystack(&stack);
                  break;
             case 5:
                  exit(0);
