@@ -113,7 +113,7 @@ int main(){
                 head = insertatend(head);
                 break;
             case 6:
-                head = deleteatfront(head);
+                head = deletefront(head);
                 break;
             case 7:
                 head = insertatfront(head);
